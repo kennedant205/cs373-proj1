@@ -13,8 +13,8 @@ The file accepts the following formats:\
 `transition <state_num>  <input_char>  <new_state_num>`\
 *Note: if a state is not a start or accept state, it does not have to be specified using `state`. Instead, you can just defined its transitions.*
 
-The language used by the NFAdoes not recognize all characters. Instead it only recognizes the following:\
-- [a,z]\
+The language used by the NFA does not recognize all characters. Instead it only recognizes the following:
+- [a,z]
 - [0,9]\
 The user string and transition specifcations must only use these characters. Any deviation will result in the program teminating.\
 *Note: transitions may also use E. In this context, we use it to represent lambda/epsilon transition (skip reading the string and move to next state)*
