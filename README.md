@@ -1,5 +1,4 @@
-# cs373-proj1
-NFA Specification Program:
+# cs373-proj1: NFA Specification Program
 
 # Overview
 This program constructs an non-deterministic finite automata (NFA) based on file input and tests a user specified string against it. The program is invoked as follows:\
